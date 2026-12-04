@@ -22,9 +22,9 @@ int main()
     char    c = ReadChar();
 
     if (IsVowel(c))
-        cout << "\nYES Letter \'" << c << "\' is vowel";
+        cout << "\nYES Letter \'" << c << "\' is vowel" << endl;
     else
-        cout << "\nNO Letter \'" << c << "\' is NOT vowel";
+        cout << "\nNO Letter \'" << c << "\' is NOT vowel" << endl;
 
     return (0);
 }
